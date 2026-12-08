@@ -57,7 +57,7 @@
     "dailyDraft": {
       "meeting": "CS110-2026-12-08",
       "worked": "We found character NPC models and also car models that shall be used in the game. These 3D models will be animated and coded into the game.",
-      "next": "I will",
+      "next": "I will help pick out models for the players.",
       "blocker": "",
       "evidence": ""
     },
@@ -132,6 +132,15 @@
         "next": "Next, I plan to continue developing the game concept, organize our ideas, decide on the main gameplay features, and start preparing the project for development in Unity using C#.",
         "blocker": "No major blockers right now. I may need help organizing the project and figuring out how to turn our ideas into working game features.",
         "evidence": "https://github.com/ChrisGuillen07/FinalPersonalRepo/tree/main/FinalPersonalFolder",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "We found character NPC models and also car models that shall be used in the game. These 3D models will be animated and coded into the game.",
+        "next": "I will help pick out models for the players.",
+        "blocker": "",
+        "evidence": "",
         "tasks": []
       }
     ]
