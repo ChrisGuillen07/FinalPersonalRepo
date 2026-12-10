@@ -57,7 +57,7 @@
     "dailyDraft": {
       "meeting": "CS110-2026-12-10",
       "worked": "We brainstormed ideas for the ending of the game.",
-      "next": "",
+      "next": "We will code the options tat can lead tot he good ending and the bad ending.",
       "blocker": "",
       "evidence": ""
     },
@@ -139,6 +139,15 @@
         "revision": 1,
         "worked": "We found character NPC models and also car models that shall be used in the game. These 3D models will be animated and coded into the game.",
         "next": "I will help pick out models for the players.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-10",
+        "revision": 1,
+        "worked": "We brainstormed ideas for the ending of the game.",
+        "next": "We will code the options tat can lead tot he good ending and the bad ending.",
         "blocker": "",
         "evidence": "",
         "tasks": []
