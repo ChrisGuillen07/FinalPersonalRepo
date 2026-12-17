@@ -55,9 +55,9 @@
       }
     },
     "dailyDraft": {
-      "meeting": "CS110-2026-12-10",
-      "worked": "We brainstormed ideas for the ending of the game.",
-      "next": "We will code the options tat can lead tot he good ending and the bad ending.",
+      "meeting": "CS110-2026-12-17",
+      "worked": "We finished up the bugs and glitches in the game. We imrpoved some of the animations.",
+      "next": "We shall submit the game into Canvas for final submissionn.",
       "blocker": "",
       "evidence": ""
     },
@@ -148,6 +148,15 @@
         "revision": 1,
         "worked": "We brainstormed ideas for the ending of the game.",
         "next": "We will code the options tat can lead tot he good ending and the bad ending.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 1,
+        "worked": "We finished up the bugs and glitches in the game. We imrpoved some of the animations.",
+        "next": "We shall submit the game into Canvas for final submissionn.",
         "blocker": "",
         "evidence": "",
         "tasks": []
